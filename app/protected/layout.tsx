@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+﻿import { Suspense } from "react";
 import { redirect } from "next/navigation";
 
 import { Sidebar } from "@/components/layout/sidebar";
@@ -39,9 +39,7 @@ async function AuthenticatedWorkspace({
             </p>
           </div>
 
-          <span className="max-w-[200px] truncate text-sm text-muted-foreground">
-            {data.claims.email}
-          </span>
+          
 
         </header>
 

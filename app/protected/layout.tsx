@@ -18,17 +18,16 @@ async function AuthenticatedWorkspace({
   }
 
   return (
-    <div className="flex min-h-screen bg-background">
+    <div className="flex min-h-screen flex-col bg-background lg:flex-row">
 
-      {/* Sidebar */}
+      {/* Responsive Sidebar */}
       <Sidebar />
 
       {/* Main Workspace */}
       <div className="flex min-w-0 flex-1 flex-col">
 
-        {/* Top Header */}
-        <header className="flex min-h-16 items-center justify-between gap-4 border-b border-border px-6 py-4">
-
+        {/* Desktop Header */}
+        <header className="hidden min-h-16 items-center border-b border-border px-6 py-4 lg:flex">
           <div>
             <h2 className="text-sm font-semibold">
               Student Workspace
@@ -38,13 +37,10 @@ async function AuthenticatedWorkspace({
               Capture. Understand. Stay Updated.
             </p>
           </div>
-
-          
-
         </header>
 
         {/* Dynamic Page Content */}
-        <main className="flex-1 p-6 md:p-8">
+        <main className="min-w-0 flex-1 p-4 sm:p-6 lg:p-8">
           {children}
         </main>
 
